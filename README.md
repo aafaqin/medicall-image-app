@@ -48,3 +48,4 @@ See [mac_setup.md](mac_setup.md) for detailed instructions on setting up this pr
 
 - **TorchXRayVision**: [https://github.com/mlmed/torchxrayvision](https://github.com/mlmed/torchxrayvision)
 - **Streamlit**: [https://streamlit.io/](https://streamlit.io/)
+# medicall-image-app
