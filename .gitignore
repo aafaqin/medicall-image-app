@@ -1,0 +1,24 @@
+# Data
+xrv_demo_data/
+xrv_demo_sanity/
+nih_sanity_20/
+data/
+sample_images/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
